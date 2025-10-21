@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>❤️ Feliz 21, 3.5, CORAZÓN! ❤️</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      transition: background 1s;
+    }
+
+    .container {
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+      width: 90%;
+      max-width: 500px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+      animation: fadeIn 1s ease-in;
+    }
+
+    h1, h2, p {
+      margin-bottom: 15px;
+    }
+
+    .heart-btn {
+      background: none;
+      border: none;
+      font-size: 50px;
+      cursor: pointer;
+      color: #ff3366;
+      animation: beat 1s infinite;
+      transition: transform 0.3s;
+    }
+
+    .heart-btn:hover { transform: scale(1.2); }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      margin-top: 10px;
+    }
+
+    .screen { display: none; }
+    .active { display: block; }
+
+    .final {
+      font-size: 28px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .btn-si {
+      background: #ff3366;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 18px;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .btn-si:hover {
+      background: #ff6688;
+      transform: scale(1.1);
+    }
+
+    .corazon {
+      position: fixed;
+      color: #ff3366;
+      font-size: 20px;
+      animation: flotar 6s linear infinite;
+      bottom: 0;
+    }
+
+    @keyframes flotar {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-100vh); opacity: 0; }
+    }
+
+    .music-btn {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background: rgba(255, 255, 255, 0.3);
+      border: none;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      font-size: 22px;
+      cursor: pointer;
+      color: #ff3366;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+    }
+
+    .music-btn:hover {
+      transform: scale(1.1);
+      background: rgba(255, 255, 255, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <!-- Botón música -->
+  <button class="music-btn" id="musicToggle">🎵</button>
+
+  <!-- Audio -->
+  <audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <!-- PANTALLA 1 -->
+    <div class="screen active" id="screen1">
+      <h1>💖 Feliz 21, 3.5 💖</h1>
+      <p>Gracias por estos momentos tan lindos juntos, eres mi razón favorita de cada día 🥰</p>
+      <button class="heart-btn" onclick="nextScreen(2)">❤️</button>
+    </div>
+
+    <!-- PANTALLA 2 -->
+    <div class="screen" id="screen2">
+      <h2>🌹 Cada día contigo... 🌹</h2>
+      <p>
+        Es una nueva historia que quiero escribir a tu lado.  
+        Eres la persona que llena mi vida de colores, sonrisas y abrazos.  
+        Te amo más de lo que las palabras pueden decir. 💕
+      </p>
+      <button class="heart-btn" onclick="nextScreen(3)">💞</button>
+    </div>
+
+    <!-- PANTALLA 3 -->
+    <div class="screen" id="screen3">
+      <h2>📸 Nuestro momento 📸</h2>
+      <p>Cada minuto a tu lado es el más feliz de mi vida 💌</p>
+      <img src="foto.jpeg" alt="Foto bonita">
+      <button class="heart-btn" onclick="nextScreen(4)">💘</button>
+    </div>
+
+    <!-- PANTALLA 4 -->
+    <div class="screen" id="screen4">
+      <h2>🌹 Para ti con mucho amor... 🌹</h2>
+      <p>
+        A veces las palabras se quedan cortas para describir lo que siento por ti, pero aun así quiero intentarlo.  
+        Eres esa luz suave que me acompaña incluso en los días nublados, la calma que mi alma necesita cuando todo parece girar demasiado rápido.  
+        Tu sonrisa tiene algo mágico, convierte lo común en extraordinario, y tu mirada… es mi lugar seguro. 💖  
+
+        Desde que llegaste, mi mundo se volvió más bonito, más tierno y lleno de motivos para sonreír.  
+        No sé qué hice para merecerte, pero sí sé que quiero seguir construyendo momentos contigo, uno a uno, hasta que el tiempo se canse de contarlos.  
+
+        Gracias por ser tú, por existir tan bonito, y por hacer que mi corazón se sienta en casa cada vez que pienso en ti. 💕
+      </p>
+      <button class="heart-btn" onclick="nextScreen(5)">💞</button>
+    </div>
+
+    <!-- PANTALLA 5 -->
+    <div class="screen" id="screen5">
+      <h2>💌 Te amo 💌</h2>
+      <p>Siempre voy a elegirte, Aunque el mundo se nos venga abajo, siempre encontraré una razón para seguir intentándolo una vez más... 💕</p>
+      <button class="heart-btn" onclick="nextScreen(6)">💘</button>
+    </div>
+
+    <!-- PANTALLA 6 -->
+    <div class="screen" id="screen6">
+      <h2 class="final">💍 ¿Quieres ser mi novia? 💍</h2>
+      <p>Prometo hacerte sonreír cada día 💫</p>
+      <button class="btn-si" onclick="mostrarCorazones()">¡Sí, quiero! 💕</button>
+    </div>
+  </div>
+
+  <script>
+    let currentScreen = 1;
+    const music = document.getElementById("musica");
+    const musicBtn = document.getElementById("musicToggle");
+    let playing = false;
+
+    musicBtn.addEventListener("click", () => {
+      if (playing) {
+        music.pause();
+        musicBtn.textContent = "🎵";
+      } else {
+        music.play();
+        musicBtn.textContent = "🔇";
+      }
+      playing = !playing;
+    });
+
+    function nextScreen(num) {
+      document.getElementById(`screen${currentScreen}`).classList.remove("active");
+      document.getElementById(`screen${num}`).classList.add("active");
+      currentScreen = num;
+      document.body.style.background = `linear-gradient(135deg, hsl(${Math.random()*360},80%,80%), #fad0c4)`;
+    }
+
+    function mostrarCorazones() {
+      for (let i = 0; i < 20; i++) {
+        let heart = document.createElement("div");
+        heart.classList.add("corazon");
+        heart.innerHTML = "💖";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 6000);
+      }
+      alert("💘 Sabía que dirías que sí 💘");
+    }
+  </script>
+</body>
+</html>
